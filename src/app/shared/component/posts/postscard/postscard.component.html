@@ -1,0 +1,11 @@
+<mat-card class="mb-3">
+  <mat-card-title>{{post.title|summary:20}}</mat-card-title>
+  <mat-card-content>
+    <p>{{post.body |summary:80}}</p>
+
+  </mat-card-content>
+  <mat-card-actions class=" d-flex justify-content-between">
+    <button (click)="onedit(post)" mat-raised-button color="primary">edit</button>
+    <button (click)="onremove(post.id)" mat-raised-button color="warn">remove</button>
+  </mat-card-actions>
+</mat-card>

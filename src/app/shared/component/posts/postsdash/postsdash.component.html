@@ -1,0 +1,14 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-6 offset-md-3">
+<app-postform></app-postform>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4" *ngFor="let post of postArr; trackBy:trackbyId">
+            <app-postscard
+            [post]="post"
+            ></app-postscard>
+        </div>
+    </div>
+</div>

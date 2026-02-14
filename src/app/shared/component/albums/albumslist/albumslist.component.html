@@ -1,0 +1,27 @@
+<div class="container mt-4">
+  <table class="table table-bordered table-striped text-center">
+    <thead class="table-dark">
+      <tr>
+      
+        <th>sr</th>
+        <th>userID</th>
+        <th>Title</th>
+        <th>edit</th>
+        <th>remove</th>
+
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let album of getdata; let i = index">
+           <td>{{ album.id }}</td>
+        <td>{{ album.userId }}</td>
+        <td>{{ album.title }}</td>
+        <td><button (click)="onedit(album)"  mat-raised-button color="primary">Edit</button></td>
+        <td><button (click)="onremove(album.id)" mat-raised-button color="warn">remove</button></td>
+
+      </tr>
+    </tbody>
+  </table>
+</div>
+

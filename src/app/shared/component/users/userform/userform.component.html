@@ -1,1 +1,31 @@
-<p>userform works!</p>
+<form [formGroup]="userform" (ngSubmit)="onsubmit()">
+    <div class="form-group">
+        <label for="postId">postId</label>
+        <input type="number" class="form-control"
+        formControlName="postId">
+    
+    </div>
+         <div class="form-group">
+        <label for="name">name</label>
+        <input type="text" class="form-control"
+        formControlName="name">
+        </div>
+             <div class="form-group">
+        <label for="email">email</label>
+        <input type="text" class="form-control"
+        formControlName="email">
+        </div>
+             <div class="form-group">
+        <label for="body">body</label>
+        <input type="text" class="form-control"
+        formControlName="body">
+        </div>
+        <button *ngIf="!isineditmode"  class="btn-block" mat-raised-button color="primary">Add Todo </button>
+        <button (click)="onupdate()" *ngIf="isineditmode"  type="button" class="btn-block" mat-raised-button color="primary">update Todo </button>
+
+</form>
+
+
+
+
+

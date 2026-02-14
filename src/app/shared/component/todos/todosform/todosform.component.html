@@ -1,1 +1,27 @@
-<p>todosform works!</p>
+
+
+<form [formGroup]="todoform" (ngSubmit)="oncreate()">
+
+    <div class="form-group">
+        <label for="userId">userId</label>
+        <input type="text"  class="form-control" 
+        formControlName="userId">
+    </div>
+    
+    <div class="form-group">
+        <label for="title">title</label>
+        <input type="text"  class="form-control" 
+        formControlName="title">
+    </div>
+    
+    <div class="form-group">
+        <label for="completed">completed</label>
+        <input type="text"  class="form-control" 
+        formControlName="completed">
+    </div>
+
+    <button *ngIf="!isineditmode" class="btn-block" mat-raised-button color="primary"> Add todo</button>
+    <button *ngIf="isineditmode" type="button" (click)="onupdate()" class="btn-block" mat-raised-button color="primary"> update todo</button>
+
+
+</form>

@@ -1,0 +1,9 @@
+
+
+export interface Iuser{
+    id:number
+    postId:number,
+    name:string,
+    email:string,
+    body:string
+}

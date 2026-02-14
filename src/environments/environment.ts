@@ -4,7 +4,9 @@
 
 export const environment = {
   production: false,
-  BASE_URL:`https://jsonplaceholder.typicode.com`
+  BASE_URL:`https://jsonplaceholder.typicode.com`,
+   USERS_URL:`https://jsonplaceholder.typicode.com/comments`,
+
 };
 
 /*

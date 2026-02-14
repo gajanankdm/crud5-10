@@ -1,1 +1,12 @@
-<p>todoscard works!</p>
+<mat-card class="mb-3">
+  <mat-card-title>{{getdata.completed}}</mat-card-title>
+  <mat-card-subtitle>{{getdata.userId}}</mat-card-subtitle>
+  <mat-card-content>
+    <p>{{getdata.title}}</p>
+  
+  </mat-card-content>
+  <mat-card-actions class="d-flex justify-content-between">
+    <button (click)="onedit(getdata)" mat-raised-button color="primary">edit</button>
+    <button (click)="onremove(getdata.id)" mat-raised-button color="warn">remove</button>
+  </mat-card-actions>
+</mat-card>

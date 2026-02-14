@@ -21,6 +21,9 @@ import { UsercardComponent } from './shared/component/users/usercard/usercard.co
 import { HttpClientModule } from '@angular/common/http';
 import { summaryPipe } from './shared/pipe/summary.pipe';
 import { GetconformComponent } from './shared/component/posts/getconform/getconform.component';
+import { AlbumsdashComponent } from './shared/component/albums/albumsdash/albumsdash.component';
+import { AlbumslistComponent } from './shared/component/albums/albumslist/albumslist.component';
+import { AlbumsformComponent } from './shared/component/albums/albumsform/albumsform.component';
 
 @NgModule({
   declarations: [
@@ -35,7 +38,10 @@ import { GetconformComponent } from './shared/component/posts/getconform/getconf
     UserformComponent,
     UsercardComponent,
     summaryPipe,
-    GetconformComponent
+    GetconformComponent,
+    AlbumsdashComponent,
+    AlbumslistComponent,
+    AlbumsformComponent
   ],
   imports: [
     BrowserModule,
